@@ -1,0 +1,308 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; /* Sets a clean, modern font */
+}
+
+.hero-container {
+    height: 100vh; /* Full height of the viewport */
+    display: flex; /* Use Flexbox for centering */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: center; /* Center items vertically */
+    align-items: center; /* Center items horizontally */
+    text-align: center; /* Center text */
+    color: white; /* White text color */
+    background-image: url('your-campus-image.jpg'); /* Background image */
+    background-size: cover; /* Cover the entire container */
+    background-position: center; /* Center the image */
+    position: relative; /* Position for potential overlay */
+}
+
+h1 {
+    font-size: 3em; /* Larger font size for the main heading */
+    margin: 0; /* Remove default margin */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Add shadow for better visibility */
+}
+
+p {
+    font-size: 1.5em; /* Slightly smaller font size for the paragraph */
+    margin-top: 10px; /* Space between heading and paragraph */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7); /* Shadow effect for paragraph */
+}
+
+/* testimonial  */
+
+
+.testimonial-section {
+    padding: 40px 20px; /* Add padding for spacing */
+    background-color: grey; /* Light background color for contrast */
+    text-align: center; /* Center text */
+}
+
+.testimonial-container {
+    display: flex; /* Use Flexbox for layout */
+    justify-content: space-around; /* Evenly space testimonials */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    margin-top: 20px; /* Space between heading and testimonials */
+}
+
+.testimonial {
+    background: grey; /* White background for each testimonial */
+    border-radius: 10px; /* Rounded corners */
+    padding: 20px; /* Internal padding */
+    margin: 10px; /* Margin between testimonials */
+    width: 300px; /* Fixed width for testimonials */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Shadow effect */
+}
+
+.student-photo {
+    width: 80px; /* Set width for student photo */
+    height: 80px; /* Set height for student photo */
+    border-radius: 50%; /* Make the photo circular */
+    margin-bottom: 15px; /* Space below the photo */
+}
+
+.quote {
+    font-style: italic; /* Italicize the quote */
+    color: #333; /* Dark color for text */
+}
+
+.student-name {
+    font-weight: bold; /* Bold for student names */
+    color: #555; /* Slightly lighter color for names */
+}
+
+/* news  */
+.news-section {
+    padding: 40px 20px; /* Add padding for spacing */
+    background-color:palevioletred /* White background for contrast */
+    text-aligncenter; /* Center text */
+}
+
+.news-container {
+    display: flex; /* Use Flexbox for layout */
+    flex-direction: column; /* Arrange items in a column */
+    align-items: center; /* Center items */
+    margin-top: 20px; /* Space between heading and news items */
+}
+
+.news-item {
+    background:palevioletred; /* Light gray background for each news item */
+    border-radius: 10px; /* Rounded corners */
+    padding: 20px; /* Internal padding */
+    margin: 10px 0; /* Margin between news items */
+    width: 80%; /* Adjust width to fit content */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Shadow effect */
+}
+
+.news-item h3 {
+    margin: 0; /* Remove default margin */
+    color: #333; /* Dark color for titles */
+}
+
+.news-item p {
+    margin: 5px 0; /* Margin for paragraphs */
+    color: #555; /* Slightly lighter color for text */
+}
+
+/* council  */
+.council-section {
+    padding: 40px 20px; /* Add padding for spacing */
+    background-color:palevioletred; /* Light background color for contrast */
+    text-align: center; /* Center text */
+}
+
+.council-container {
+    display: grid; /* Use Grid layout */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Responsive grid */
+    gap: 20px; /* Space between grid items */
+    margin-top: 20px; /* Space between heading and council members */
+}
+
+.council-member {
+    background: palevioletred; /* White background for each member */
+    border-radius: 10px; /* Rounded corners */
+    padding: 20px; /* Internal padding */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Shadow effect */
+    text-align: center; /* Center text within each member box */
+}
+
+.member-photo {
+    width: 100px; /* Set width for member photo */
+    height: 100px; /* Set height for member photo */
+    border-radius: 50%; /* Make the photo circular */
+    margin-bottom: 15px; /* Space below the photo */
+}
+
+/* gallery page  */
+
+.gallery-section {
+    padding: 40px 20px; /* Add padding for spacing */
+    background-color: grey; /* Light grey background for contrast */
+    text-align: center; /* Center text */
+}
+
+.gallery-container {
+    display: grid; /* Use Grid layout */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Responsive grid */
+    gap: 15px; /* Space between grid items */
+    margin-top: 20px; /* Space between heading and gallery images */
+}
+
+.gallery-image {
+    width: 100%; /* Set width to 100% of grid item */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 8px; /* Rounded corners for images */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Shadow effect for images */
+}
+
+ /* another news section  */
+ .news-section {
+    padding: 40px 20px; /* Add padding for spacing */
+    background-color:palevioletred; /* White background for contrast */
+    border: 1px solid #ccc; /* Border for definition */
+    border-radius: 8px; /* Rounded corners */
+    margin-top: 20px; /* Space above the news section */
+}
+
+.news-section h2 {
+    text-align: center; /* Center the main heading */
+    margin-bottom: 20px; /* Space below the heading */
+}
+
+.news-item {
+    margin-bottom: 20px; /* Space between news items */
+    padding: 15px; /* Padding inside each news item */
+    border: 1px solid #e1e1e1; /* Light border around each item */
+    border-radius: 5px; /* Rounded corners for news items */
+    transition: background-color 0.3s; /* Transition effect for hover */
+}
+
+.news-item:hover {
+    background-color: grey; /* Light grey background on hover */
+}
+
+.news-item h3 {
+    margin: 0; /* Remove default margin */
+    font-size: 1.2em; /* Slightly larger font for headlines */
+}
+
+.news-item p {
+    margin: 5px 0 0; /* Space above paragraph, no space below */
+}
+ /* navbar  */
+ .navbar {
+    background-color: #333; /* Dark background for the navbar */
+    color: #ffffff; /* White text color */
+    padding: 15px 20px; /* Padding for spacing */
+}
+
+.navbar .container {
+    display: flex; /* Use flexbox for layout */
+    justify-content: space-between; /* Space between logo and nav links */
+    align-items: center; /* Center items vertically */
+}
+
+.navbar .logo {
+    font-size: 1.5em; /* Larger font size for the logo */
+}
+
+.nav-links {
+    list-style: none; /* Remove bullet points from the list */
+    display: flex; /* Display links in a row */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+.nav-links li {
+    margin-left: 20px; /* Space between links */
+}
+
+.nav-links a {
+    color: white; /* White text color for links */
+    text-decoration: none; /* Remove underline from links */
+    transition: color 0.3s; /* Transition effect for hover */
+}
+
+.nav-links a:hover {
+    color: #ffa500; /* Change color on hover */
+}
+/* .testimonial flexbox and grid  */
+.testimonials {
+    display: flex; /* Arrange testimonials in a row */
+    flex-wrap: wrap; /* Allow wrapping to the next line */
+    justify-content: space-around; /* Space out items evenly */
+}
+
+.testimonial {
+    flex: 1 1 30%; /* Each testimonial takes up 30% of the width */
+    margin: 10px; /* Space between testimonials */
+    padding: 20px; /* Padding inside each testimonial */
+    background-color: grey; /* Light background color */
+}
+ /* grid structure ex  */
+ .council {
+    display: grid; /* Use grid layout */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Responsive columns */
+    gap: 20px; /* Space between items */
+}/* Global Styles */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; /* Sets a clean, modern font */
+}
+
+/* Hero Section */
+.hero-container {
+    height: 100vh; /* Full height of the viewport */
+    display: flex; /* Use Flexbox for centering */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: center; /* Center items vertically */
+    align-items: center; /* Center items horizontally */
+    text-align: center; /* Center text */
+    color: pink; /* Text color */
+    background-image: url('your-campus-image.jpg'); /* Background image */
+    background-size: cover; /* Cover the entire container */
+    background-position: center; /* Center the image */
+    position: relative; /* Position for potential overlay */
+}
+
+h1 {
+    font-size: 3em; /* Larger font size for the main heading */
+    margin: 0; /* Remove default margin */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Add shadow for better visibility */
+}
+
+p {
+    font-size: 1.5em; /* Slightly smaller font size for the paragraph */
+    margin-top: 10px; /* Space between heading and paragraph */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7); /* Shadow effect for paragraph */
+}
+
+/* Testimonial Section */
+.testimonial-section {
+    padding: 40px 20px; /* Add padding for spacing */
+    background-color: grey; /* Light background color for contrast */
+    text-align: center; /* Center text */
+}
+
+.testimonial-container {
+    display: flex; /* Use Flexbox for layout */
+    justify-content: space-around; /* Evenly space testimonials */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    margin-top: 20px; /* Space between heading and testimonials */
+}
+
+.testimonial {
+    background: grey; /* White background for each testimonial */
+    border-radius: 10px; /* Rounded corners */
+    padding: 20px; /* Internal padding */
+    margin: 10px; /* Margin between testimonials */
+    width: 300px; /* Fixed width for testimonials */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Shadow effect 
+
+
+.council-member {
+    padding: 15px; /* Padding inside each member box */
+    background-color:grey; /* Background for each member */
+}

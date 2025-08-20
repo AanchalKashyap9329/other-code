@@ -1,0 +1,198 @@
+.body{
+    margin: 0;
+    padding: 0;
+    
+  display: flex;
+  flex-direction: column;
+    min-height: 100vh;  /
+        /* margin: 0; */
+    
+}
+
+
+
+
+.myntra-logo{
+    height:70px ; 
+    top: 0;
+    margin-right: 20px;
+    display: block;
+
+
+    
+}
+
+
+
+.nav-bar{
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    display: flex;
+    width:50%;
+    list-style: none;
+    align-items: center;
+    justify-content: space-around;
+    margin-right: 80px;
+        
+    }
+    .nav a{
+        color: white;
+        background-color: black;
+        border-radius: 20px;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+
+
+    nav a:hover {
+        color: white; 
+        background-color: black; 
+        border-radius: 5px; 
+    }
+
+
+    .search-bar{
+        position: absolute;
+        border-radius: none;
+        display: flex;
+        width:20%;
+        align-items: center;
+        justify-content: space-around;
+        align-items: center;
+        top: 0;
+        margin-right: 80px;
+        margin-top: 1%;
+        right: 50%;
+    }
+
+    .icons{
+        position: absolute;
+        right: 0%;
+        align-items: center;
+        gap: 15px;
+        top: 0%;
+        margin-top: 1%;
+        display: flex;
+        justify-content: space-around;
+        margin-right: 20px;
+    }
+  .banner{
+    width: 100%;
+    height: 800px;
+    background-image: url(tamanna-rumee-lpGm415q9JA-unsplash.jpg);
+    background-position: center;
+    background-size: cover; 
+ 
+  }
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 50px;
+    justify-content: center;
+    background-color:lightgray;  
+}
+
+.product {
+    text-align: center;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease-in-out;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 100%;
+    height: 250px;  
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #333;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+}
+
+.discount {
+    font-size: 15px;
+    color: red;
+    text-decoration: line-through;
+    margin-left: 5px;
+}
+
+
+
+
+
+
+footer {
+    background-color: #222;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    position: relative;
+    top: 1vh;
+    
+
+    
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px;
+}
+
+.footer-section {
+ 
+    margin: 10px;
+}
+
+.footer-section h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 5px 0;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+    
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    margin-top: 15px;
+    font-size: 14px;
+}
+

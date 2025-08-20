@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Carousel Test</title>
+</head>
+<body>
+
+  <h2 id="gameName">Cricket</h2>
+
+  <div id="carousel" style="display: flex; width: 300px; overflow: hidden;">
+    <img class="slide" src="https://via.placeholder.com/300x200?text=Cricket" data-name="Cricket">
+    <img class="slide" src="https://via.placeholder.com/300x200?text=Football" data-name="Football">
+    <img class="slide" src="https://via.placeholder.com/300x200?text=Volleyball" data-name="Volleyball">
+  </div>
+
+  <button onclick="nextSlide()">Next Slide</button>
+
+  <script>
+    const carousel = document.getElementById("carousel");
+    const slides = document.querySelectorAll(".slide");
+    const gameName = document.getElementById("gameName"); 
+    let index = 0;
+
+    function nextSlide() {
+      index = (index + 1) % slides.length;
+      carousel.style.transform = `translateX(-${index * 300}px)`;
+      gameName.textContent = slides[index].dataset.name;
+    }
+  </script>
+</body>
+</html>
+  
